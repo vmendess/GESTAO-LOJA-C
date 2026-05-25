@@ -1,0 +1,17 @@
+# Visual Studio (cache local da IDE)
+.vs/
+*.user
+
+# Node
+node_modules/
+
+# Painel — backups/dados de runtime
+painel/backups/
+
+# Dados gerados em tempo de execução pelo sistema em C
+vendas.txt
+fechamento.txt
+
+# Logs e temporários
+*.log
+*.tmp

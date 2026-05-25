@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Painel da Loja</title>
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🛒</text></svg>" />
+</head>
+<body>
+
+  <!-- ===================== LOGIN ===================== -->
+  <div id="login" class="login-wrap">
+    <form id="loginForm" class="login-card" autocomplete="off">
+      <div class="login-logo">🛒</div>
+      <h1>Painel da Loja</h1>
+      <p class="login-sub">Sistema de Gestão • acesse com seu usuário</p>
+
+      <label>Usuário</label>
+      <input id="loginUser" type="text" placeholder="admin" required />
+
+      <label>Senha</label>
+      <input id="loginPass" type="password" placeholder="••••" required />
+
+      <button type="submit" class="btn btn-accent btn-block">Entrar</button>
+      <div id="loginErro" class="form-erro"></div>
+    </form>
+  </div>
+
+  <!-- ===================== APP ===================== -->
+  <div id="app" class="app hidden">
+    <!-- Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand">
+        <span class="brand-icon">🛒</span>
+        <span class="brand-name">Loja</span>
+      </div>
+      <nav id="nav" class="nav"></nav>
+      <div class="sidebar-foot">
+        <div class="user-chip">
+          <div class="user-avatar" id="userAvatar">A</div>
+          <div class="user-meta">
+            <strong id="userNome">—</strong>
+            <span id="userCargo" class="badge">—</span>
+          </div>
+        </div>
+        <button id="logout" class="btn btn-ghost btn-block">Sair</button>
+      </div>
+    </aside>
+
+    <!-- Conteúdo -->
+    <main class="content">
+      <header class="topbar">
+        <button id="menuToggle" class="icon-btn only-mobile" aria-label="Menu">☰</button>
+        <h2 id="viewTitulo">Dashboard</h2>
+        <span class="ro-chip" title="Este painel não grava nada">🔒 somente leitura</span>
+        <button id="refresh" class="icon-btn" title="Atualizar agora">⟳</button>
+      </header>
+      <section id="view" class="view"></section>
+    </main>
+  </div>
+
+  <!-- Toast -->
+  <div id="toast" class="toast hidden"></div>
+
+  <script src="app.js"></script>
+</body>
+</html>

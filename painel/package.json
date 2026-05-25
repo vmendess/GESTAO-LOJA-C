@@ -1,0 +1,10 @@
+{
+  "name": "painel-loja",
+  "version": "1.0.0",
+  "description": "Front-end web (dark, minimalista) para o Sistema de Gestao de Loja em C. Le e grava nos mesmos arquivos de dados (dados.txt / vendas.txt) sem alterar o codigo C.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "private": true
+}
